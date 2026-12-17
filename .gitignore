@@ -1,0 +1,87 @@
+
+# -------------------------------
+# Python bytecode and cache
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+.venv/
+venv/
+env/
+ENV/
+myvenv/
+
+# -------------------------------
+# Environment variables and secrets
+# -------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# -------------------------------
+# Local IDE and OS files
+# -------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------
+# Logs and temporary files
+# -------------------------------
+*.log
+logs/
+tmp/
+temp/
+
+# -------------------------------
+# Streamlit local settings
+# -------------------------------
+.streamlit/secrets.toml
+
+# -------------------------------
+# Local vector databases / indexes
+# Review these paths before committing:
+# ignore generated indexes, not source documents
+# -------------------------------
+chroma_db/
+chroma/
+vectorstore/
+vector_store/
+.faiss/
+*.faiss
+*.index
+
+# -------------------------------
+# Generated model artifacts
+# -------------------------------
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# -------------------------------
+# Optional local document/data folders
+# Uncomment only if these contain private,
+# large, or reproducible local files.
+# -------------------------------
+# data/raw/
+# data/processed/
+# documents/
+# *.pdf

@@ -1,0 +1,40 @@
+[
+    {
+        "question": "Explain precision and recall. How do they differ, and what kinds of errors does each metric focus on?",
+        "expected_facts": [
+            "Precision = TP / (TP + FP): among predicted positives, the fraction that are correct.",
+            "Recall = TP / (TP + FN): among actual positives, the fraction that are correctly identified.",
+            "Precision is concerned with false positives; recall is concerned with false negatives."
+        ],
+        "expected_pages": [
+            177,
+            178,
+            184
+        ]
+    },
+    {
+        "question": "What is the purpose of splitting data into training and testing sets in machine learning?",
+        "expected_facts": [
+            "The training set is used to fit or train the model.",
+            "The test set is held out to evaluate how well the trained model generalizes to unseen data.",
+            "Keeping test data separate helps estimate performance on new examples and avoid evaluating only on training data."
+        ],
+        "expected_pages": [
+            35,
+            36
+        ]
+    },
+    {
+        "question": "Compare grid search and randomized search for hyperparameter tuning. How does each explore candidate settings?",
+        "expected_facts": [
+            "Grid search evaluates all combinations in the specified parameter grid.",
+            "Randomized search samples a fixed number of parameter combinations from the specified search space.",
+            "Grid search can be expensive for large grids; randomized search can explore broader spaces with a limited budget."
+        ],
+        "expected_pages": [
+            190,
+            191,
+            192
+        ]
+    }
+]
