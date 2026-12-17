@@ -1,0 +1,26 @@
+# API and web UI
+fastapi
+uvicorn[standard]
+streamlit
+requests
+
+# Vector database, embeddings, and PDF loading
+chromadb
+sentence-transformers
+pypdf
+
+# LLM provider and environment configuration
+langchain-groq
+python-dotenv
+
+# Optional: keep only if your source imports/calls OpenAI directly
+openai
+
+# BM25 sparse retrieval
+rank-bm25
+
+# LangChain integration for ChromaDB
+langchain-chroma
+
+# LangChain document chunking utilities
+langchain-text-splitters
